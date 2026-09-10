@@ -1,0 +1,23 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}Student Portal{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'student_records/style.css' %}">
+</head>
+<body>
+    <nav>
+        <img src="{% static 'student_records/logo.png' %}" alt="Logo" height="40" style="vertical-align:middle;">
+        <a href="{% url 'home' %}">Home</a> |
+        <a href="{% url 'student_list' %}">Students</a> |
+        <a href="{% url 'add_student' %}">Add Student</a> |
+        <a href="{% url 'search_student' %}">Search</a> |
+        <a href="{% url 'high_scorers' %}">High Scorers</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+    <footer>
+        <p>&copy; 2026 College Portal</p>
+    </footer>
+</body>
+</html>

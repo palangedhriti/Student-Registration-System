@@ -1,0 +1,15 @@
+{% extends 'student_records/base.html' %}
+{% block content %}
+<div class="main-container">
+    <div class="center-box">
+        <h1>Update Student</h1>
+        <form method="POST">
+            {% csrf_token %}
+            <input type="text" name="name" value="{{ student.name }}" placeholder="Enter name">
+            <input type="text" name="marks" value="{{ student.marks }}" placeholder="Enter marks">
+            <input type="text" name="department" value="{{ student.department }}" placeholder="Enter department">
+            <button type="submit">Update</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Nunito:wght@400;600&display=swap');
+
+/* Global font for everything */
+body {
+    font-family: "Poppins", "Nunito", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url("bg.jpg") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Headings use a bold serif font */
+h1, h2, h3 {
+    font-family: "Georgia", serif;
+}
+
+/* Buttons use a modern sans-serif */
+button {
+    font-family: "Nunito", sans-serif;
+}
+
+/* Table text uses monospace for clarity */
+table, th, td {
+    font-family: "Courier New", monospace;
+}
+
+/* Navigation bar */
+nav {
+    background-color: rgba(57, 90, 127, 0.9);
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+nav img {
+    height: 40px;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Center everything below nav */
+.main-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: -40px;
+}
+
+/* Home page heading */
+.portal-heading {
+    color: white;
+    font-family: "Georgia", serif;
+    font-size: 60px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 35px;
+    letter-spacing: 2px;
+    text-shadow: 0 3px 8px rgba(0,0,0,0.6);
+}
+
+/* All Students page heading */
+.students-heading {
+    color: #395A7F;
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+/* High Scores page container (horizontal center only) */
+.highscores-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;   /* horizontal center */
+    margin-top: 30px;      /* keeps it near the top */
+}
+
+/* High Scores heading */
+.highscores-heading {
+    color: #395A7F;
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* Centered translucent box (Add/Search/Update pages) */
+.center-box {
+    background-color: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    padding: 50px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    text-align: center;
+    width: 450px;
+}
+
+/* Heading inside box */
+.center-box h1 {
+    color: #395A7F;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+}
+
+/* Vertical button layout */
+.center-box .button-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Buttons (default blue) */
+.center-box button {
+    padding: 12px;
+    background-color: #395A7F;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.center-box button:hover {
+    background-color: #2f4c6b;
+    transform: scale(1.05);
+}
+
+/* Update button (green) */
+.center-box button[type="submit"] {
+    background-color: #4CAF50;
+}
+
+.center-box button[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* Cancel button */
+.cancel-btn {
+    display: inline-block;
+    padding: 12px;
+    background-color: rgba(57, 90, 127, 0.15);
+    color: #395A7F;
+    border: 1px solid #395A7F;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.cancel-btn:hover {
+    background-color: #395A7F;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Form layout */
+.center-box form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Input styling */
+.center-box input {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    border: 1px solid rgba(57, 90, 127, 0.6);
+    border-radius: 6px;
+    background-color: rgba(57, 90, 127, 0.1);
+    color: #395A7F;
+    box-sizing: border-box;
+}
+
+.center-box input::placeholder {
+    color: rgba(30, 58, 138, 0.7);
+}
+
+/* Transparent table */
+table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    width: 80%;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid rgba(219, 234, 254, 0.6);
+    padding: 12px;
+    text-align: center;
+    color: #395A7F;
+}
+
+th {
+    background-color: rgba(57, 90, 127, 0.9);
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(240, 249, 255, 0.4);
+}
+
+tr:hover {
+    background-color: rgba(224, 242, 254, 0.6);
+}
+
+/* Footer fixed at bottom */
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    background-color: rgba(57, 90, 127, 0.9);
+    color: white;
+    font-size: 14px;
+    box-shadow: 0 -2px 4px rgba(0,0,0,0.1);
+}

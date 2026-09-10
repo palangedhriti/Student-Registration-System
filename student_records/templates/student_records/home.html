@@ -1,0 +1,14 @@
+{% extends 'student_records/base.html' %}
+{% block content %}
+<div class="main-container">
+    <h1 class="portal-heading">Welcome to the Student Portal..</h1>
+    <div class="center-box">
+        <div class="button-group">
+            <a href="{% url 'student_list' %}"><button>View Students</button></a>
+            <a href="{% url 'add_student' %}"><button>Add Student</button></a>
+            <a href="{% url 'search_student' %}"><button>Search Student</button></a>
+            <a href="{% url 'high_scorers' %}"><button>High Scorers</button></a>
+        </div>
+    </div>
+</div>
+{% endblock %}

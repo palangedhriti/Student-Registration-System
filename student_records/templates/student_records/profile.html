@@ -1,0 +1,10 @@
+{% extends 'student_records/base.html' %}
+{% block content %}
+<h2>Student Profile</h2>
+<div class="profile-card">
+    <img src="{% static 'student_records/student.png' %}" alt="Student Photo" width="120">
+    <h3>{{ student.name }}</h3>
+    <p>Marks: {{ student.marks }}</p>
+    <p>Department: {{ student.department }}</p>
+</div>
+{% endblock %}
