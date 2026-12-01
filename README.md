@@ -17,7 +17,7 @@ A full-stack web application built with Python and Django designed to manage stu
 * **Backend:** Python, Django
 * **Frontend:** HTML, CSS
 * **Database:** SQLite3
-* **Tools:** Git, GitHub, Jupyter Notebook
+* **Tools:** GitHub, Jupyter Notebook
 
 ---
 
